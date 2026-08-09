@@ -122,7 +122,7 @@ scrape_configs:
 
 ## Requirements
 
-- Docker, or Go 1.22 or newer for local development
+- Docker, or Go 1.25 or newer for local development
 - Pi-hole v6 with API access enabled
 - A Pi-hole app password
 
